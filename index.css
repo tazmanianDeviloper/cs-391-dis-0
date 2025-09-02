@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+div{
+    width: 80vw;
+    margin: 0 auto;
+    background-color: rosybrown;
+    text-align: center;
+}
